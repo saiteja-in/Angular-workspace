@@ -1,0 +1,9 @@
+<div *ngIf="users.length === 0">
+  <p>Loading...</p>
+</div>
+
+<div *ngIf="users.length > 0">
+  <div *ngFor="let user of users" >
+    <pre>{{ user | json }}</pre>
+  </div>
+</div>
